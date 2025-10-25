@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"m":"TrabajoActividad9","l":"co.edu.poli.actividad9.model"},{"m":"TrabajoActividad9","l":"co.edu.poli.actividad9.servicios"},{"m":"TrabajoActividad9","l":"co.edu.poli.actividad9.vista"}];updateSearchResults();
